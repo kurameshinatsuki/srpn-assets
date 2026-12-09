@@ -1,0 +1,53 @@
+name: Migrate Option B2 Assets
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  copy-renamed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Copy renamed assets from images/ using assets-map.json
+        run: |
+          node -e '
+          const fs = require("fs");
+          const path = require("path");
+          const map = JSON.parse(fs.readFileSync("assets-map.json", "utf8"));
+          let copied = 0, skipped = 0, missing = [];
+          for (const e of map.entries) {
+            if (!e.renamed) continue;
+            if (!fs.existsSync(e.old_path)) { missing.push(e.old_path); continue; }
+            if (!fs.existsSync(e.new_path)) {
+              fs.mkdirSync(path.dirname(e.new_path), { recursive: true });
+              fs.copyFileSync(e.old_path, e.new_path);
+              copied++;
+            } else {
+              skipped++;
+            }
+          }
+          console.log(JSON.stringify({ copied, skipped, missing }));
+          if (missing.length) process.exit(1);
+          '
+
+      - name: Commit and push copied assets
+        run: |
+          git config user.name "sp-gitpack-bot"
+          git config user.email "bot@supremus-prod.local"
+          git add decors pnj cartes ui
+          if git diff --cached --quiet; then
+            echo "Nothing new to commit"
+          else
+            git commit -m "feat(migration): copy all 754 renamed Option B2 assets from images/"
+            git push
+          fi
