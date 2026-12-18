@@ -305,7 +305,7 @@
   },
   {
     "id": "c17882594147793bf75",
-    "name": "Asta Fusion du Diable",
+    "name": "Asta (Fusion du Diable)",
     "franchise": "Black Clover",
     "rank": "S",
     "potentiel": {
@@ -881,7 +881,7 @@
   },
   {
     "id": "c1788275622122898wa",
-    "name": "Code Max",
+    "name": "Code (Max)",
     "franchise": "Boruto Next Génération",
     "rank": "S",
     "potentiel": {
@@ -993,7 +993,7 @@
   },
   {
     "id": "c17882758876854u9iq",
-    "name": "Naruto Hokage",
+    "name": "Naruto (Hokage)",
     "franchise": "Boruto Next Génération",
     "rank": "S",
     "potentiel": {
@@ -1009,7 +1009,7 @@
   },
   {
     "id": "c1788275923680gtmao",
-    "name": "Sasuke Adulte",
+    "name": "Sasuke (Adulte)",
     "franchise": "Boruto Next Génération",
     "rank": "S",
     "potentiel": {
@@ -1121,7 +1121,7 @@
   },
   {
     "id": "c1789126153393e45g1",
-    "name": "Tanjiro SB",
+    "name": "Tanjiro (SB)",
     "franchise": "Demon Slayer",
     "rank": "B",
     "potentiel": {
@@ -1137,7 +1137,7 @@
   },
   {
     "id": "c1789125832741lu3m5",
-    "name": "Tanjiro WB",
+    "name": "Tanjiro (WB)",
     "franchise": "Demon Slayer",
     "rank": "C",
     "potentiel": {
@@ -1185,7 +1185,7 @@
   },
   {
     "id": "c1788250227227e5o9s",
-    "name": "Zenitsu Infinite Castle",
+    "name": "Zenitsu (Infinite Castle)",
     "franchise": "Demon Slayer",
     "rank": "B",
     "potentiel": {
@@ -1489,7 +1489,7 @@
   },
   {
     "id": "c1788217295351fe039",
-    "name": "Tanjiro Roi Démon",
+    "name": "Tanjiro (Roi Démon)",
     "franchise": "Demon Slayer",
     "rank": "A",
     "potentiel": {
@@ -2065,7 +2065,7 @@
   },
   {
     "id": "c17884938057592laizj",
-    "name": "Gojo Jeune",
+    "name": "Gojo (Jeune)",
     "franchise": "Jujutsu Kaisen",
     "rank": "C",
     "potentiel": {
@@ -2129,7 +2129,7 @@
   },
   {
     "id": "c17884520675103pni3x",
-    "name": "Ino JJK",
+    "name": "Ino (JJK)",
     "franchise": "Jujutsu Kaisen",
     "rank": "C",
     "potentiel": {
@@ -2257,7 +2257,7 @@
   },
   {
     "id": "c1788454481127vvjtcg",
-    "name": "Megumi Shibuya",
+    "name": "Megumi (Shibuya)",
     "franchise": "Jujutsu Kaisen",
     "rank": "C",
     "potentiel": {
@@ -2305,7 +2305,7 @@
   },
   {
     "id": "c1788422186621vj9zud",
-    "name": "Momo JJK",
+    "name": "Momo (JJK)",
     "franchise": "Jujutsu Kaisen",
     "rank": "C",
     "potentiel": {
@@ -2417,7 +2417,7 @@
   },
   {
     "id": "c1788404733317dg98n5",
-    "name": "Yuta JJK0",
+    "name": "Yuta (JJK0)",
     "franchise": "Jujutsu Kaisen",
     "rank": "C",
     "potentiel": {
@@ -2433,7 +2433,7 @@
   },
   {
     "id": "c178843325833196m1sc",
-    "name": "Geto JJK0",
+    "name": "Geto (JJK0)",
     "franchise": "Jujutsu Kaisen",
     "rank": "B",
     "potentiel": {
@@ -2449,7 +2449,7 @@
   },
   {
     "id": "c1788424533497xh6ji9",
-    "name": "Gojo Shibuya",
+    "name": "Gojo (Shibuya)",
     "franchise": "Jujutsu Kaisen",
     "rank": "B",
     "potentiel": {
@@ -2497,7 +2497,7 @@
   },
   {
     "id": "c1788495068852b1r03m",
-    "name": "Mahito Shibuya",
+    "name": "Mahito (Shibuya)",
     "franchise": "Jujutsu Kaisen",
     "rank": "B",
     "potentiel": {
@@ -2529,7 +2529,7 @@
   },
   {
     "id": "c1788485204076ldk577",
-    "name": "Sukuna 4 Doigts",
+    "name": "Sukuna (4 Doigts)",
     "franchise": "Jujutsu Kaisen",
     "rank": "B",
     "potentiel": {
@@ -2561,7 +2561,7 @@
   },
   {
     "id": "c1788419795997ptp34k",
-    "name": "Gojo Shinjuku",
+    "name": "Gojo (Shinjuku)",
     "franchise": "Jujutsu Kaisen",
     "rank": "A",
     "potentiel": {
@@ -2625,7 +2625,7 @@
   },
   {
     "id": "c1788453362411xc62fh",
-    "name": "Maki Shibuya",
+    "name": "Maki (Shibuya)",
     "franchise": "Jujutsu Kaisen",
     "rank": "B",
     "potentiel": {
@@ -2641,7 +2641,7 @@
   },
   {
     "id": "c1788458305588r5wzld",
-    "name": "Sukuna 15 Doigts",
+    "name": "Sukuna (15 Doigts)",
     "franchise": "Jujutsu Kaisen",
     "rank": "A",
     "potentiel": {
@@ -2657,7 +2657,7 @@
   },
   {
     "id": "c1788449163078du3drs",
-    "name": "Sukuna Heian",
+    "name": "Sukuna (Heian)",
     "franchise": "Jujutsu Kaisen",
     "rank": "A",
     "potentiel": {
@@ -2673,7 +2673,7 @@
   },
   {
     "id": "c1788437931146z8qrjs",
-    "name": "Sukuna Shinjuku",
+    "name": "Sukuna (Shinjuku)",
     "franchise": "Jujutsu Kaisen",
     "rank": "A",
     "potentiel": {
@@ -2721,7 +2721,7 @@
   },
   {
     "id": "c17884195518681drflf",
-    "name": "Yuji Shibuya",
+    "name": "Yuji (Shibuya)",
     "franchise": "Jujutsu Kaisen",
     "rank": "B",
     "potentiel": {
@@ -3121,7 +3121,7 @@
   },
   {
     "id": "c1788371358077hia61",
-    "name": "Deku Rogue Hero",
+    "name": "Deku (Rogue Hero)",
     "franchise": "My Heros Academia",
     "rank": "A",
     "potentiel": {
@@ -3281,7 +3281,7 @@
   },
   {
     "id": "c178813319691645nli",
-    "name": "Gaara 4GGS",
+    "name": "Gaara (4GGS)",
     "franchise": "Naruto Shippuden",
     "rank": "C",
     "potentiel": {
@@ -3409,7 +3409,7 @@
   },
   {
     "id": "c17887000003004rkmgq",
-    "name": "Kakashi Kid",
+    "name": "Kakashi (Kid)",
     "franchise": "Naruto Shippuden",
     "rank": "C",
     "potentiel": {
@@ -3585,7 +3585,7 @@
   },
   {
     "id": "c1788700000014kevwwt",
-    "name": "Obito Kid",
+    "name": "Obito (Kid)",
     "franchise": "Naruto Shippuden",
     "rank": "C",
     "potentiel": {
@@ -3649,7 +3649,7 @@
   },
   {
     "id": "c1788135220489dsjnj",
-    "name": "Sakura 4GGS",
+    "name": "Sakura (4GGS)",
     "franchise": "Naruto Shippuden",
     "rank": "C",
     "potentiel": {
@@ -3681,7 +3681,7 @@
   },
   {
     "id": "c1788700000100acaazr",
-    "name": "Sasuke Hebi",
+    "name": "Sasuke (Hebi)",
     "franchise": "Naruto Shippuden",
     "rank": "C",
     "potentiel": {
@@ -3953,7 +3953,7 @@
   },
   {
     "id": "c1788133151259da2fz",
-    "name": "Obito Rage",
+    "name": "Obito (Rage)",
     "franchise": "Naruto Shippuden",
     "rank": "B",
     "potentiel": {
@@ -4001,7 +4001,7 @@
   },
   {
     "id": "c1788700000200epbwgj",
-    "name": "Sasuke Taka",
+    "name": "Sasuke (Taka)",
     "franchise": "Naruto Shippuden",
     "rank": "B",
     "potentiel": {
@@ -4065,7 +4065,7 @@
   },
   {
     "id": "c1788138302454z00nd",
-    "name": "Hashirama Edo",
+    "name": "Hashirama (Edo)",
     "franchise": "Naruto Shippuden",
     "rank": "S",
     "potentiel": {
@@ -4081,7 +4081,7 @@
   },
   {
     "id": "c17881392296522w2mb",
-    "name": "Itachi Edo",
+    "name": "Itachi (Edo)",
     "franchise": "Naruto Shippuden",
     "rank": "A",
     "potentiel": {
@@ -4097,7 +4097,7 @@
   },
   {
     "id": "c17881394030458k8sy",
-    "name": "Kabuto Ermite",
+    "name": "Kabuto (Ermite)",
     "franchise": "Naruto Shippuden",
     "rank": "A",
     "potentiel": {
@@ -4113,7 +4113,7 @@
   },
   {
     "id": "c1788139532923msapm",
-    "name": "Kakashi 4GGS",
+    "name": "Kakashi (4GGS)",
     "franchise": "Naruto Shippuden",
     "rank": "A",
     "potentiel": {
@@ -4129,7 +4129,7 @@
   },
   {
     "id": "c1788133272387ms18l",
-    "name": "Madara Obito",
+    "name": "Madara (Obito)",
     "franchise": "Naruto Shippuden",
     "rank": "A",
     "potentiel": {
@@ -4145,7 +4145,7 @@
   },
   {
     "id": "c1788138203462pq1t0",
-    "name": "Madara Edo",
+    "name": "Madara (Edo)",
     "franchise": "Naruto Shippuden",
     "rank": "S",
     "potentiel": {
@@ -4161,7 +4161,7 @@
   },
   {
     "id": "c178813886115047q3u",
-    "name": "Madara Kage",
+    "name": "Madara (Kage)",
     "franchise": "Naruto Shippuden",
     "rank": "A",
     "potentiel": {
@@ -4209,7 +4209,7 @@
   },
   {
     "id": "c1788138335697c6jbz",
-    "name": "Minato KMC",
+    "name": "Minato (KMC)",
     "franchise": "Naruto Shippuden",
     "rank": "A",
     "potentiel": {
@@ -4225,7 +4225,7 @@
   },
   {
     "id": "c1788139275155a2tx6",
-    "name": "Nagato Edo",
+    "name": "Nagato (Edo)",
     "franchise": "Naruto Shippuden",
     "rank": "A",
     "potentiel": {
@@ -4241,7 +4241,7 @@
   },
   {
     "id": "c17881355390605aron",
-    "name": "Naruto Ermite",
+    "name": "Naruto (Ermite)",
     "franchise": "Naruto Shippuden",
     "rank": "B",
     "potentiel": {
@@ -4257,7 +4257,7 @@
   },
   {
     "id": "c1788138908005u2u91",
-    "name": "Naruto Full KMC",
+    "name": "Naruto (Full KMC)",
     "franchise": "Naruto Shippuden",
     "rank": "A",
     "potentiel": {
@@ -4273,7 +4273,7 @@
   },
   {
     "id": "c17881394974632e0xx",
-    "name": "Naruto KMC",
+    "name": "Naruto (KMC)",
     "franchise": "Naruto Shippuden",
     "rank": "A",
     "potentiel": {
@@ -4289,7 +4289,7 @@
   },
   {
     "id": "c17881389733860mryo",
-    "name": "Obito 4GGS",
+    "name": "Obito (4GGS)",
     "franchise": "Naruto Shippuden",
     "rank": "A",
     "potentiel": {
@@ -4321,7 +4321,7 @@
   },
   {
     "id": "c1788139131070255jb",
-    "name": "Sasuke 4GGS",
+    "name": "Sasuke (4GGS)",
     "franchise": "Naruto Shippuden",
     "rank": "A",
     "potentiel": {
@@ -4337,7 +4337,7 @@
   },
   {
     "id": "c1788139815978xv98d",
-    "name": "Sasuke MSE",
+    "name": "Sasuke (MSE)",
     "franchise": "Naruto Shippuden",
     "rank": "A",
     "potentiel": {
@@ -4353,7 +4353,7 @@
   },
   {
     "id": "c1788122160446sr06u",
-    "name": "Sasuke Akatsuki",
+    "name": "Sasuke (Akatsuki)",
     "franchise": "Naruto Shippuden",
     "rank": "A",
     "potentiel": {
@@ -4385,7 +4385,7 @@
   },
   {
     "id": "c1788139641696gcox0",
-    "name": "Tobi Masque Blanc",
+    "name": "Tobi (Masque Blanc)",
     "franchise": "Naruto Shippuden",
     "rank": "A",
     "potentiel": {
@@ -4465,7 +4465,7 @@
   },
   {
     "id": "c17881418809887vdku",
-    "name": "Madara Rikudo",
+    "name": "Madara (Rikudo)",
     "franchise": "Naruto Shippuden",
     "rank": "S",
     "potentiel": {
@@ -4481,7 +4481,7 @@
   },
   {
     "id": "c17881419181049xs4r",
-    "name": "Naruto The Last",
+    "name": "Naruto (The Last)",
     "franchise": "Naruto Shippuden",
     "rank": "S",
     "potentiel": {
@@ -4497,7 +4497,7 @@
   },
   {
     "id": "c17881416848097vxlx",
-    "name": "Naruto 6 Paths",
+    "name": "Naruto (6 Paths)",
     "franchise": "Naruto Shippuden",
     "rank": "S",
     "potentiel": {
@@ -4513,7 +4513,7 @@
   },
   {
     "id": "c1788141805988mkg7q",
-    "name": "Obito Rikudo",
+    "name": "Obito (Rikudo)",
     "franchise": "Naruto Shippuden",
     "rank": "S",
     "potentiel": {
@@ -4529,7 +4529,7 @@
   },
   {
     "id": "c17881419439336u3nx",
-    "name": "Sasuke The Last",
+    "name": "Sasuke (The Last)",
     "franchise": "Naruto Shippuden",
     "rank": "S",
     "potentiel": {
@@ -4545,7 +4545,7 @@
   },
   {
     "id": "c1788141726222c9bzx",
-    "name": "Sasuke 6 Paths",
+    "name": "Sasuke (6 Paths)",
     "franchise": "Naruto Shippuden",
     "rank": "S",
     "potentiel": {
@@ -4721,7 +4721,7 @@
   },
   {
     "id": "c17882624179571l73f",
-    "name": "Luffy WCI",
+    "name": "Luffy (WCI)",
     "franchise": "One Piece",
     "rank": "B",
     "potentiel": {
@@ -4785,7 +4785,7 @@
   },
   {
     "id": "c1788262625451gs5vb",
-    "name": "Luffy Onigashima",
+    "name": "Luffy (Onigashima)",
     "franchise": "One Piece",
     "rank": "A",
     "potentiel": {
@@ -5185,7 +5185,7 @@
   },
   {
     "id": "c17882726454877cr89",
-    "name": "Garou Monstre",
+    "name": "Garou (Monstre)",
     "franchise": "One Punch Man",
     "rank": "A",
     "potentiel": {
@@ -5201,7 +5201,7 @@
   },
   {
     "id": "c1788273044215nl1se",
-    "name": "Garou Cosmique",
+    "name": "Garou (Cosmique)",
     "franchise": "One Punch Man",
     "rank": "S",
     "potentiel": {
@@ -5217,7 +5217,7 @@
   },
   {
     "id": "c1788268054553qdd3i",
-    "name": "Genos Final",
+    "name": "Genos (Final)",
     "franchise": "One Punch Man",
     "rank": "A",
     "potentiel": {
@@ -5665,7 +5665,7 @@
   },
   {
     "id": "c17890559053700rxjn",
-    "name": "Adamai Adulte",
+    "name": "Adamai (Adulte)",
     "franchise": "Wakfu",
     "rank": "B",
     "potentiel": {
@@ -5777,7 +5777,7 @@
   },
   {
     "id": "c178905529274218ze9",
-    "name": "Tristepin Dieu Iop",
+    "name": "Tristepin (Dieu Iop)",
     "franchise": "Wakfu",
     "rank": "A",
     "potentiel": {
@@ -5857,7 +5857,7 @@
   },
   {
     "id": "c1789054945649r0c1m",
-    "name": "Yugo Adulte",
+    "name": "Yugo (Adulte)",
     "franchise": "Wakfu",
     "rank": "A",
     "potentiel": {
